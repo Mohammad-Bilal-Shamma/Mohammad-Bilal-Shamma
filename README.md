@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Mohammad Bilal Shamma
+#  Hi, I'm Mohammad Bilal Shamma
 
 ### Front-End Developer  • Software Engineering 
 
@@ -10,7 +10,7 @@
 
 ---
 
-# 🚀 About Me
+#  About Me
 
 I'm a passionate **Front-End Developer** focused on building modern, responsive, and high-performance web applications.
 
@@ -20,7 +20,7 @@ I believe that great software is built through continuous learning, problem-solv
 
 ---
 
-# 💻 Tech Stack
+#  Tech Stack
 
 ### Front-End
 
@@ -58,18 +58,6 @@ I believe that great software is built through continuous learning, problem-solv
 - Backend Integration
 
 ---
-
-# 🎯 What I Love
-
-- 💙 Building beautiful user interfaces
-- ⚡ Writing clean and maintainable code
-- 📱 Responsive web design
-- 🚀 Learning modern technologies
-- 🤝 Working with development teams
-- 🧩 Solving challenging programming problems
-
----
-
 
 ---
 
